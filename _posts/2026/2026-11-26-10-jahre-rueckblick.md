@@ -30,7 +30,7 @@ gallery:
     text: "Die Naturfreunde pflanzen am Freundschaftsplatz zwischen Denzlingen und Heuweiler weiter — und pressen aus heimischem Streuobst den ersten eigenen Apfelsaft."
   - img: /assets/images/kino/IMG_5344.jpg
     title: "2024"
-    text: "Open-Air-Kino an der Jugendhütte, ein Sommerabend mit Musik und Film unter freiem Himmel — im Januar war mit der Grünen Flotte das erste Carsharing-Auto ins Dorf gekommen."
+    text: "Open-Air-Kino auf dem Schulhof, ein Sommerabend mit Musik und Film unter freiem Himmel — im Januar war mit der Grünen Flotte das erste Carsharing-Auto ins Dorf gekommen."
   - img: /assets/images/naturschutz/gruppe-rondell.jpg
     title: "2025"
     text: "Aus dem kargen Halbrondell an der Dorfstraße wird eine artenreiche Wildstaudenpflanzung mit rund 200 Pflanzen und 500 Blumenzwiebeln, finanziert aus dem Budget der 750-Jahr-Feier."
