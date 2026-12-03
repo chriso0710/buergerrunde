@@ -11,7 +11,7 @@ Eine unserer ersten Aktionen war die Anschaffung eines Verkehrs-Smilies zur Redu
 
 Seit 2021 betreiben wir sehr erfolgreich das Lastenvelo Carlos, kostenlos auszuleihen und zu nutzen für alle.
 
-Weitere Schwerpunkte unserer Arbeit in der AG sind die Mitfahraktion "Orangener Punkt", die Einführung von Carsharing-Angeboten sowie eines Bürgerbusses zwischen Heuweiler und Gundelfingen (Bahnhof und Straba-Endhaltestelle). Ein umfassendes Impulspapier zur Mobilität im Dorf ("Heuweiler bewegt sich") haben wir maßgeblich entwickelt.
+Weitere Schwerpunkte unserer Arbeit in der AG sind die Mitfahraktion "Orangener Punkt" und die Einführung von Carsharing-Angeboten. Für einen Bürgerbus zwischen Heuweiler und Gundelfingen (Bahnhof und Straba-Endhaltestelle) haben wir uns jahrelang eingesetzt — seit Februar 2026 fährt er im Normalbetrieb, getragen vom Bürgerbus e.V. und den beiden Gemeinden. Ein umfassendes Impulspapier zur Mobilität im Dorf ("Heuweiler bewegt sich") haben wir maßgeblich entwickelt.
 
 Zur Förderung des Klimaschutzes in unserer Gemeinde haben wir uns an der Gründung des Klimaschutz-Ausschusses durch den Gemeinderat im Jahr 2022 beteiligt und entsenden zwei Mitglieder darin. Themen wir alternative Energien (Photovoltaik, Windkraft, Solarthermie), aber auch Sanierung von Wohngebäuden (Wärmedämmung) sowie verschiedene Formen der Nah- und Fernwärme diskutieren wir mit und versuchen, deren Umsetzung zu fördern.
 
@@ -21,7 +21,7 @@ Zur Förderung des Klimaschutzes in unserer Gemeinde haben wir uns an der Gründ
 - Fahrradmobilität: E-Lastenrad im Sharingbetrieb mit Anbindung an LastenVelo Freiburg eV., bessere Fahrradinfrastruktur, sicherer und guter Radweg nach Gundelfingen, Anbindung an das Radschnellwegenetz.
 - Mitfahraktion Orangener Punkt: Eine Mitnahme-/Mitfahrgelegenheit auf freiwilliger Basis mit mehreren Haltepunkten in der Region.
 - E-Car-Sharing: Installation von Elektroautos in Kooperation mit einem südbadischen Anbieter, möglichst in Zusammenarbeit mit der Gemeinde. Fester zentraler Standort einer öffentlichen Ladestation für E-Autos und E-Bikes.
-- Bürgerbus: Wir arbeiten an einer verlässlichen Bürgerbus-Verbindung zwischen Heuweiler und Gundelfingen.
+- Bürgerbus: Wir haben den Weg für eine verlässliche Bürgerbus-Verbindung zwischen Heuweiler und Gundelfingen bereitet. Seit Februar 2026 fährt der "Stadt-Land-Bus" im Normalbetrieb — wir unterstützen ihn weiterhin.
 - Dorfladen, Dorftreffpunkt, lokaler Konsum.
 - Die AG hat, in Kooperation mit der Bürgergenossenschaft Heuweiler, ein umfangreiches Impulspapier zur Verbesserung der Mobilität und der dazu notwendigen Infrastruktur vorgelegt.
 
