@@ -2,7 +2,7 @@
 title: "Vernetzungstreffen am 28. Januar — diesmal bei uns in Heuweiler"
 categories: [Gemeinschaft, Bürgerrunde]
 author: fg
-image: "/assets/images/verein/iz-14.jpg"
+image: "/assets/images/buergernetz/netz.jpg"
 event: 2027-01-28 18:00:00
 location: Café IZ, Heuweiler
 description: "Einladung zum Vernetzungstreffen mit Engagierten aus Gundelfingen und der Allmende am 28. Januar 2027 um 18:00 Uhr im Café IZ in Heuweiler."
