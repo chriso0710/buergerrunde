@@ -16,7 +16,7 @@ Aber: Aufgeschoben ist nicht aufgehoben! Wir haben einen Termin gefunden und mö
 
 **Donnerstag, 28. Januar 2027, ab 18:00 Uhr im Café IZ in Heuweiler**
 
-So setzen wir unseren Austausch im neuen Jahr fort und füttern ihn mit frischen Ideen. Tragt euch den Termin am besten gleich fest in eure Kalender ein! Eine Agenda stellen wir noch zusammen und verschicken sie rechtzeitig.
+So setzen wir unseren Austausch im neuen Jahr fort und füttern ihn mit frischen Ideen. Tragt euch den Termin am besten gleich fest in eure Kalender ein!
 
 Bewährt hat sich bisher ein einfacher Ablauf: eine kurze Vorstellungsrunde, ein Blick darauf, was bei den einzelnen Gruppen im vergangenen Jahr lief, ein Brainstorming über Aktionen, die wir gemeinsam angehen könnten — und genug Zeit für offenen Austausch. Wer etwas aus der eigenen Gruppe berichten möchte, ist herzlich dazu eingeladen.
 
