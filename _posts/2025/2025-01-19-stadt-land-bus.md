@@ -13,7 +13,7 @@ Das Projekt wird im Gemeinderat Heuweiler durch Claudia Schultz, Vorstandsmitgli
 
 ## Fahrzeug und Ausstattung
 
-Der Stadt-Land-Bus wird als Kleinbus mit Platz für acht Fahrgäste und einen Fahrer ausgelegt sein. Er ist barrierefrei, mit einem Niederflureinstieg und einer Möglichkeit zur sicheren Mitnahme von Rollstühlen. Geplant ist ein vollelektrisches Fahrzeug, das mit einer Reichweite von 150 bis 250 km eine umweltfreundliche Alternative bietet. Zur Ausstattung gehören Klimaanlage, bequeme Sitze, Haltegriffe und ein Informationsdisplay.
+Der Stadt-Land-Bus wird als Kleinbus mit Platz für acht Fahrgäste und einen Fahrer ausgelegt sein. Einen Niederflureinstieg hat er nicht und ist damit nicht barrierefrei; Rollstühle können aber sicher mitgenommen werden. Geplant ist ein vollelektrisches Fahrzeug, das mit einer Reichweite von 150 bis 250 km eine umweltfreundliche Alternative bietet. Zur Ausstattung gehören Klimaanlage, bequeme Sitze, Haltegriffe und ein Informationsdisplay.
 
 ## Routen und Haltestellen
 

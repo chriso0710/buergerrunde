@@ -23,7 +23,7 @@ Genau dort haben wir eine Lücke: Aus Gundelfingen fahren einige mit, **aus Heuw
 - eine umfangreiche Einweisung in das Fahrzeug
 - eine lebendige Gemeinschaft von Fahrerinnen und Fahrern
 
-Der Bus ist ein barrierefreier Kleinbus mit Platz für acht Fahrgäste. Niemand muss sofort einen festen Dienst übernehmen: Meldet euch, schaut es euch an, fahrt einmal mit. Und wer selbst nicht fahren kann oder möchte, kann den Verein als Fördermitglied unterstützen.
+Der Bus ist ein Kleinbus mit Platz für acht Fahrgäste und fährt elektrisch — ohne Gangschaltung, leise und damit sehr einfach zu fahren. Niemand muss sofort einen festen Dienst übernehmen: Meldet euch, schaut es euch an, fahrt einmal mit. Und wer selbst nicht fahren kann oder möchte, kann den Verein als Fördermitglied unterstützen.
 
 Fragen beantworte ich gern direkt — oder schreibt eine Mail an [mitglieder@stadtland-bus.de](mailto:mitglieder@stadtland-bus.de).
 
