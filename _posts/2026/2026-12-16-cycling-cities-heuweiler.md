@@ -17,8 +17,8 @@ Die Bürgerrunde holt **Ingwar Perowanowitsch** nach Heuweiler: Am **Freitag, 23
 
 Er nimmt euch mit auf eine Reise durch Europa und erzählt Geschichten von inspirierenden Menschen, die auch in Zeiten schlechter Nachrichten nicht den Kopf in den Sand stecken, sondern für eine bessere Zukunft anpacken. Einfach zurücklehnen und mit etwas mehr Zuversicht nach Hause gehen.
 
-Der Filmemacher und Journalist aus Freiburg ist für seinen Dokumentarfilm *Cycling Cities* mit dem Rad zu den schönsten Fahrradstädten Europas gefahren — Amsterdam, Utrecht, Kopenhagen, Paris — und hat dort nachgefragt, wie sie das geschafft haben. Im Herbst 2024 radelte er in 110 Tagen von Freiburg bis zur Weltklimakonferenz nach Baku. Sein Buch *Cycling Cities — Die leise Revolution der Städte* ist im Leykam-Verlag erschienen.
+Der Filmemacher und Journalist aus Freiburg ist für seinen Dokumentarfilm *Cycling Cities* mit dem Rad zu den schönsten Fahrradstädten Europas gefahren, nach Amsterdam, Utrecht, Kopenhagen und Paris, und hat dort nachgefragt, wie sie das geschafft haben. Im Herbst 2024 radelte er in 110 Tagen von Freiburg bis zur Weltklimakonferenz nach Baku. Sein Buch *Cycling Cities: Die leise Revolution der Städte* ist im Leykam-Verlag erschienen.
 
 Und danach bleibt Zeit für die Frage, die uns hier im Dorf beschäftigt: Was heißt das alles für Heuweiler und unsere Region?
 
-Der Eintritt kostet 5 Euro. Bringt Freunde, Nachbarn und Familie mit — und gebt die Einladung gern weiter!
+Der Eintritt kostet 5 Euro. Bringt Freunde, Nachbarn und Familie mit und gebt die Einladung gern weiter!
